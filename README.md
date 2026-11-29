@@ -10,7 +10,7 @@ Convert Outlook MSG and EML emails to PDF in bulk - one combined binder or one P
 
 ## Download
 
-Get the latest Windows build from [Releases](../../releases/latest).
+Download the free Windows installer from [Gumroad](https://murabyte.gumroad.com/l/mailbinder-trial).
 
 - Windows 10/11, 64-bit
 - Free: export up to 3 emails at a time
